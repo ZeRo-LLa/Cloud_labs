@@ -1,0 +1,35 @@
+{
+  "targetUrl": "http://localhost:8080/measurements",
+  "apiKey": "",
+  "durationSeconds": 0,
+  "logIntervalSeconds": 5,
+  "maxInFlight": 100,
+  "requestTimeoutMs": 5000,
+  "anomalyRate": 0.005,
+  "sensors": [
+    {
+      "id": "temp-01",
+      "type": "temperature",
+      "unit": "°C",
+      "intervalMs": 100,
+      "location": { "lat": 50.4501, "lon": 30.5234 },
+      "min": -10, "max": 35, "start": 21, "step": 0.3
+    },
+    {
+      "id": "hum-01",
+      "type": "humidity",
+      "unit": "%",
+      "intervalMs": 80,
+      "location": { "lat": 50.4547, "lon": 30.5238 },
+      "min": 20, "max": 95, "start": 55, "step": 0.8
+    },
+    {
+      "id": "lux-01",
+      "type": "illuminance",
+      "unit": "lx",
+      "intervalMs": 50,
+      "location": { "lat": 50.4422, "lon": 30.5367 },
+      "min": 0, "max": 20000, "start": 400, "step": 120
+    }
+  ]
+}

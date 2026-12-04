@@ -1,0 +1,11 @@
+{
+  "name": "f1-iot-emulator",
+  "version": "1.0.0",
+  "description": "Емулятор IoT-датчиків (лабораторна 3): температура, вологість, освітленість",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/index.js",
+    "receiver": "node dev/mock-receiver.js"
+  }
+}

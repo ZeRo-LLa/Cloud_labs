@@ -1,0 +1,5 @@
+dev
+node_modules
+README.md
+*.log
+.env
